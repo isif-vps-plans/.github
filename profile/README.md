@@ -2,6 +2,8 @@ ISIF 是一家主打中国大陆方向优化线路的 VPS 商家，产品线从 
 
 这篇文章把它的产品线、各区域实测速率、IP 质量和解锁表现、价格坑点一次讲清，最后给出按人群的选套餐规则。
 
+<img width="2926" height="1499" alt="image" src="https://github.com/user-attachments/assets/57e98f60-963a-4c56-99d8-721fa78f69ab" />
+
 > **选购速览**：大多数人选新加坡或香港的优化系列就够了。预算极低、只要一台能用的亚洲机，SG/JP 的 1 核 768M 年付 36 欧元；追求电信 CN2 GIA + 联通 9929 + 移动 CMIN2 三网顶级回程，直接上香港或新加坡 COM 系列。👉 [查看 ISIF 当前全部套餐与结账价](https://cloud.isif.net/order/ecs?affiliation_code=FREE20)
 
 ## 产品线怎么分：COP、COM、CM、PS 和基础款
